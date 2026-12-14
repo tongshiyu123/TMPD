@@ -24,11 +24,12 @@ Each topic is paired with a **30-day popularity trajectory**. Daily popularity i
 
 # Public Example
 
-This repository provides one fully synthetic example to illustrate the proposed data format.
+This repository provides one reviewed real sample from TMPD, including a CSV record and its corresponding image.
 
-The example text, image, identifiers, attributes, and popularity trajectory are fabricated. It is not a real dataset record and must not be used for benchmarking.
+- [Sample CSV](TMPD_sample_from_1111/sample.csv)
+- [Corresponding image](TMPD_sample_from_1111/images/)
 
-See examples/sample.json.
+This sample illustrates the dataset structure and is not sufficient for benchmarking. Access to the remaining data is subject to the controlled-access procedure described below.
 
 # Data Access
 
