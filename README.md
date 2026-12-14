@@ -26,30 +26,37 @@ Each topic is paired with a **30-day popularity trajectory**. Daily popularity i
 
 This repository provides one reviewed real sample from TMPD, including a CSV record and its corresponding image.
 
-- [Sample CSV](TMPD_sample_from_1111/sample.csv)
-- [Corresponding image](TMPD_sample_from_1111/images/)
+- [Sample CSV](TMPD_sample/sample.csv)
+- [Corresponding image](TMPD_sample/images/)
 
 This sample illustrates the dataset structure and is not sufficient for benchmarking. Access to the remaining data is subject to the controlled-access procedure described below.
 
-# Data Access
+## Data Access
 
-The complete dataset is not publicly downloadable because it contains social media content and potentially identifiable information.
+The complete TMPD dataset is not publicly downloadable because it
+contains social media content and potentially identifiable information.
+Access may be granted for approved non-commercial research, subject
+to applicable permissions and a signed Data Use Agreement.
 
-We are preparing a controlled-access process for non-commercial research, subject to institutional review and applicable sharing permissions. Access applications are not yet open.
+### How to Apply
 
-Once the process is operational, applicants will be required to:
+1. Download the [TMPD Data Use Agreement](TMPD_DUA.pdf).
+2. Complete the applicant information, research purpose, authorized
+   users, and proposed access period.
+3. Sign the agreement and obtain the required signature from the
+   responsible investigator or authorized representative.
+4. Send the signed PDF to **tongshiyu@stu.xjtu.edu.cn** with the
+   subject **TMPD Data Access Request**.
 
-Describe their research purpose, requested data, authorized users, and intended access period.
+Applications are reviewed before access is granted. Approval is
+specific to the research purpose, authorized users, access period,
+and data scope. Some fields or images may be withheld.
 
-Complete and sign the approved Data Use Agreement.
+Signing the agreement does not automatically grant access.
+Approved applicants will receive access instructions by email.
 
-Submit the application through an institutional email address.
-
-Receive written approval before obtaining the authorized research release.
-
-Contact: tongshiyu@stu.xjtu.edu.cn
-
-Signing an agreement does not automatically grant access. Some fields or images may be withheld. Please do not submit signed agreements or personal information through public GitHub issues.
+**Do not submit signed agreements, personal information, or download
+credentials through public GitHub issues.**
 
 # Usage Restrictions
 
