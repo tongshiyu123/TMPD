@@ -45,7 +45,7 @@ to applicable permissions and a signed Data Use Agreement.
    users, and proposed access period.
 3. Sign the agreement and obtain the required signature from the
    responsible investigator or authorized representative.
-4. Send the signed PDF to **tongshiyu@stu.xjtu.edu.cn** with the
+4. Send the signed PDF to **tongshiyu2023@gmail.com** with the
    subject **TMPD Data Access Request**.
 
 Applications are reviewed before access is granted. Approval is
@@ -66,7 +66,7 @@ Access does not transfer ownership of third-party content.
 
 # Privacy and Contact
 
-For privacy concerns or removal requests, contact tongshiyu@stu.xjtu.edu.cn. Please do not reproduce the affected content in public issues.
+For privacy concerns or removal requests, contact tongshiyu2023@gmail.com. Please do not reproduce the affected content in public issues.
 
 # Citation
 
